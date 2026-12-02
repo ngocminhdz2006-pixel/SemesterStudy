@@ -1,0 +1,35 @@
+### IntelliJ IDEA ###
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+.idea/
+*.iml
+
+### Node / Next.js ###
+node_modules/
+.next/
+dist/
+build/
+next-env.d.ts
+*.tsbuildinfo
+
+### Environment & Local Data ###
+.env
+.env.local
+.env.*.local
+data/
+
+### Eclipse / VS Code / OS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+.vscode/
+.DS_Store
